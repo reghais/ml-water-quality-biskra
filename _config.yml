@@ -1,0 +1,49 @@
+# Site settings
+title: "Machine Learning Applications for Terminal Complex Reservoir Water Quality"
+description: "Book companion website for 'Machine Learning Applications for Terminal Complex Reservoir Water Quality in Biskra, Algeria' by Dr. Azzeddine Reghais."
+author: "Dr. Azzeddine Reghais"
+
+url: "https://reghais.github.io"
+baseurl: "/ml-water-quality-biskra"
+
+# Theme settings
+remote_theme: just-the-docs/just-the-docs
+
+# Plugins
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+# Layout defaults
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
+# Navigation/UI settings
+nav_enabled: true
+search_enabled: true
+heading_anchors: true
+
+# Aux links for top-right header
+aux_links:
+  "Author's Profile": "https://reghais.github.io/reghais-azzeddine"
+  "GitHub Repository": "https://github.com/reghais/ml-water-quality-biskra"
+
+aux_links_new_tab: true
+
+# Jekyll configuration
+permalink: pretty
+exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - .github/
