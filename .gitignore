@@ -1,0 +1,7 @@
+# Jekyll and Bundler files
+.jekyll-cache/
+.jekyll-metadata
+_site/
+vendor/
+.bundle/
+Gemfile.lock
